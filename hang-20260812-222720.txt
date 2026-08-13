@@ -1,0 +1,72 @@
+﻿=== captured 2026-08-12T22:27:20.6282923+08:00 ===
+
+=== dwm.exe ===
+  cpu ticks t0: 4130468750
+  cpu ticks t4: 4130468750   delta 0  (0 = blocked, climbing = alive)
+
+
+Id          : 2884
+Threads     : {2888, 2916, 2960, 3772...}
+HandleCount : 3307
+
+
+
+
+
+=== our process ===
+  repro_whisper_beam is gone
+
+=== GPU engine utilisation ===
+  explorer                 luid 0x000186e4   3d         2.3%
+  csrss                    luid 0x000186e4   3d         3.1%
+  msedgewebview2           luid 0x000186e4   3d         3.0%
+  dwm                      luid 0x000186e4   3d         86.7%
+  claude                   luid 0x000186e4   3d         2.4%
+  python                   luid 0x000186e4   compute    100.0%
+  chrome                   luid 0x000186e4   3d         1.9%
+
+=== display adapters ===
+
+Status      Problem FriendlyName                  
+------      ------- ------------                  
+OK     CM_PROB_NONE Parsec Virtual Display Adapter
+OK     CM_PROB_NONE Intel(R) Arc(TM) A770 Graphics
+OK     CM_PROB_NONE AMD Radeon(TM) Graphics       
+OK     CM_PROB_NONE Intel(R) Arc(TM) A750 Graphics
+
+
+
+
+=== TDR / LiveKernelEvent in the last 30 min ===
+  08/12/2026 22:21:24  LKD_0x141_Tdr:6_IMAGE_igdkmdnd64.sys_GEN12_TRINITY11_GUC_SCHEDULER_ERROR,
+  08/12/2026 22:21:23  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 22:21:21  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 22:21:19  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 22:21:17  LKD_0x141_Tdr:6_IMAGE_igdkmdnd64.sys_GEN12_OCL_BBHANG,
+  08/12/2026 22:21:15  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 22:21:13  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+
+
+=== System log, last 30 min ===
+
+TimeCreated           ProviderName                       Id
+-----------           ------------                       --
+2026/8/12 下午 10:27:32 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 10:27:32 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 10:25:31 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 10:25:31 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 10:25:31 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 10:25:31 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 10:13:58 hcmon                               0
+2026/8/12 下午 10:13:58 hcmon                               0
+2026/8/12 下午 10:13:58 hcmon                               0
+2026/8/12 下午 10:13:58 hcmon                               0
+2026/8/12 下午 10:02:29 Service Control Manager          7040
+2026/8/12 下午 10:00:25 Service Control Manager          7040
+2026/8/12 下午 09:58:58 hcmon                               0
+2026/8/12 下午 09:58:58 hcmon                               0
+2026/8/12 下午 09:58:58 hcmon                               0
+2026/8/12 下午 09:58:58 hcmon                               0
+
+
+

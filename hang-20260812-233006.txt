@@ -1,0 +1,63 @@
+﻿=== captured 2026-08-12T23:30:06.1117984+08:00 ===
+
+=== dwm.exe ===
+  cpu ticks t0: 2713906250
+  cpu ticks t4: 2713906250   delta 0  (0 = blocked, climbing = alive)
+
+
+Id          : 41492
+Threads     : {24076, 12736, 15016, 42224...}
+HandleCount : 3262
+
+
+
+
+
+=== our process ===
+  repro_whisper_beam is gone
+
+=== GPU engine utilisation ===
+  explorer                 luid 0x00018766   3d         33.7%
+  csrss                    luid 0x00018766   3d         33.5%
+  mkl_gemm_repro           luid 0x00018766   compute    99.5%
+  claude                   luid 0x00018766   3d         32.0%
+
+=== display adapters ===
+
+Status      Problem FriendlyName                  
+------      ------- ------------                  
+OK     CM_PROB_NONE Parsec Virtual Display Adapter
+OK     CM_PROB_NONE Intel(R) Arc(TM) A770 Graphics
+OK     CM_PROB_NONE AMD Radeon(TM) Graphics       
+OK     CM_PROB_NONE Intel(R) Arc(TM) A750 Graphics
+
+
+
+
+=== TDR / LiveKernelEvent in the last 30 min ===
+  08/12/2026 23:25:40  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 23:25:00  LKD_0x141_Tdr:6_IMAGE_igdkmdnd64.sys_GEN12_TRINITY11_GUC_SCHEDULER_ERROR,
+  08/12/2026 23:24:58  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 23:24:56  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 23:24:54  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 23:24:52  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+  08/12/2026 23:24:51  LKD_0x141_Tdr:C_IMAGE_igdkmdnd64.sys_GEN12_OCL_PAGEFAULT,
+
+
+=== System log, last 30 min ===
+
+TimeCreated           ProviderName                       Id
+-----------           ------------                       --
+2026/8/12 下午 11:29:39 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 11:29:39 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 11:29:39 Microsoft-Windows-DistributedCOM ...0
+2026/8/12 下午 11:11:22 hcmon                               0
+2026/8/12 下午 11:11:22 hcmon                               0
+2026/8/12 下午 11:11:22 hcmon                               0
+2026/8/12 下午 11:11:22 hcmon                               0
+2026/8/12 下午 11:04:30 Microsoft-Windows-DistributedCOM ...6
+2026/8/12 下午 11:04:28 GSCx64                              1
+2026/8/12 下午 11:04:28 GSCx64                              1
+
+
+

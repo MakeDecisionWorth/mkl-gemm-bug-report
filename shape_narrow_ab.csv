@@ -1,0 +1,7 @@
+arm,detail
+ct2-ctl-1,=== exit=-1073740791 ===
+f16-single-1,OK  22016 steps  120 s
+f16-batch-1,OK  54407 steps  120 s
+f16-single-2,OK  20167 steps  120 s
+f16-batch-2,OK  44650 steps  120 s
+ct2-ctl-end,=== exit=-1073740791 ===

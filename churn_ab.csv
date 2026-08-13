@@ -1,0 +1,5 @@
+arm,exit,detail
+ct2-control-1,0,=== exit=-1073740791 ===
+churn1-1,0,EXCEPTION: level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+churn0-1,0,EXCEPTION: level_zero backend failed with error: 2147483646 (UR_RESULT_ERROR_UNKNOWN)
+ct2-control2-1,0,=== exit=-1073740791 ===

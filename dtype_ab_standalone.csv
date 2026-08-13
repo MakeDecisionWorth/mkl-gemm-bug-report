@@ -1,0 +1,8 @@
+arm,detail
+ct2-ctl-1,=== exit=-1073740791 ===
+f16-1,EXCEPTION: level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+f32-1,OK  12768 steps  180 s
+ct2-ctl-2,=== exit=-1073740791 ===
+f16-2,EXCEPTION: level_zero backend failed with error: 2147483646 (UR_RESULT_ERROR_UNKNOWN)
+f32-2,OK  13019 steps  180 s
+ct2-ctl-end,=== exit=-1073740791 ===

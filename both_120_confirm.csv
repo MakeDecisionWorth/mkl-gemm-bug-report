@@ -1,0 +1,3 @@
+arm,seconds,detail
+ct2-ctl,9.7,=== exit=-1073740791 ===
+f16-both-1,5,EXCEPTION: level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
